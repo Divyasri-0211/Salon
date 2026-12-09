@@ -1,0 +1,1245 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Divyasri | Personal Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --background: #0b1120;
+    --card: #131d31;
+    --primary: #38bdf8;
+    --secondary: #a78bfa;
+    --white: #ffffff;
+    --gray: #aab5c5;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--background);
+    color: var(--white);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 88%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+section {
+    padding: 90px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.section-title h2 span {
+    color: var(--primary);
+}
+
+.section-title p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+/* NAVBAR */
+
+header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    background: rgba(11,17,32,.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #26344a;
+}
+
+.navbar {
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.logo span {
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 13px;
+    color: #d1d9e6;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* HOME */
+
+.home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 100px;
+}
+
+.home-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.home-text .intro {
+    color: var(--primary);
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.home-text h1 {
+    font-size: clamp(38px, 5vw, 60px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.home-text h1 span {
+    color: var(--primary);
+}
+
+.home-text h3 {
+    font-size: 23px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.home-text h3 span {
+    color: var(--secondary);
+}
+
+.home-text p {
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 2;
+    max-width: 600px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.social-icons a {
+    height: 42px;
+    width: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid var(--primary);
+    border-radius: 50%;
+    color: var(--primary);
+    transition: .3s;
+}
+
+.social-icons a:hover {
+    background: var(--primary);
+    color: var(--background);
+    transform: translateY(-5px);
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: var(--primary);
+    color: var(--background);
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: var(--secondary);
+    transform: translateY(-3px);
+}
+
+.profile-image {
+    display: flex;
+    justify-content: center;
+}
+
+.profile-image img {
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 25px;
+    border: 3px solid var(--primary);
+    box-shadow: 0 0 35px #38bdf833;
+}
+
+/* ABOUT */
+
+.about {
+    background: #101a2d;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 20px;
+}
+
+.about-text h3 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.about-text h3 span {
+    color: var(--primary);
+}
+
+.about-text p {
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 15px;
+}
+
+.about-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.about-info div {
+    font-size: 12px;
+    color: var(--gray);
+}
+
+.about-info strong {
+    color: var(--primary);
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* SKILLS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    background: var(--card);
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 15px;
+    border: 1px solid #26344a;
+    transition: .3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary);
+}
+
+.skill-card i {
+    font-size: 35px;
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.skill-card h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.skill-card p {
+    font-size: 11px;
+    color: var(--gray);
+}
+
+/* EDUCATION */
+
+.education {
+    background: #101a2d;
+}
+
+.timeline {
+    max-width: 750px;
+    margin: auto;
+    border-left: 2px solid var(--primary);
+    padding-left: 30px;
+}
+
+.timeline-card {
+    background: var(--card);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    position: relative;
+}
+
+.timeline-card::before {
+    content: "";
+    position: absolute;
+    left: -39px;
+    top: 30px;
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    background: var(--primary);
+}
+
+.timeline-card h3 {
+    color: var(--primary);
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.timeline-card p {
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* INTERNSHIP */
+
+.internship-card {
+    max-width: 850px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 18px;
+    background: var(--card);
+    border: 1px solid #26344a;
+}
+
+.internship-card h3 {
+    color: var(--primary);
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.internship-card h4 {
+    font-weight: 400;
+    color: var(--secondary);
+    margin-bottom: 18px;
+}
+
+.internship-card p,
+.internship-card li {
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 2;
+}
+
+.internship-card ul {
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+/* PROJECTS */
+
+.projects {
+    background: #101a2d;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: var(--card);
+    padding: 28px;
+    border-radius: 15px;
+    border: 1px solid #26344a;
+    transition: .3s;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--primary);
+}
+
+.project-card i {
+    font-size: 30px;
+    color: var(--primary);
+    margin-bottom: 18px;
+}
+
+.project-card h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: var(--gray);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.project-tags span {
+    background: #24334a;
+    color: var(--primary);
+    padding: 6px 12px;
+    font-size: 10px;
+    border-radius: 20px;
+}
+
+/* CERTIFICATES */
+
+.certificate-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.certificate-card {
+    background: var(--card);
+    padding: 25px;
+    text-align: center;
+    border-radius: 15px;
+}
+
+.certificate-card i {
+    font-size: 32px;
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.certificate-card h3 {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.certificate-card p {
+    color: var(--gray);
+    font-size: 12px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: #101a2d;
+}
+
+.contact-content {
+    max-width: 700px;
+    margin: auto;
+    text-align: center;
+}
+
+.contact-content p {
+    color: var(--gray);
+    line-height: 2;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.contact-links a {
+    background: var(--card);
+    padding: 13px 20px;
+    border-radius: 10px;
+    font-size: 12px;
+    border: 1px solid #26344a;
+}
+
+.contact-links a i {
+    color: var(--primary);
+    margin-right: 8px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: var(--gray);
+    font-size: 12px;
+    border-top: 1px solid #26344a;
+}
+
+footer span {
+    color: var(--primary);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 850px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #101a2d;
+        flex-direction: column;
+        padding: 25px;
+        gap: 20px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .home-content,
+    .about-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .profile-image {
+        order: -1;
+    }
+
+    .profile-image img {
+        width: 230px;
+        height: 260px;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-image img {
+        max-width: 250px;
+    }
+}
+
+@media(max-width: 550px) {
+
+    section {
+        padding: 65px 0;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .home-text h1 {
+        font-size: 38px;
+    }
+
+    .home-text h3 {
+        font-size: 19px;
+    }
+
+    .skills-grid,
+    .projects-grid,
+    .certificate-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-info {
+        grid-template-columns: 1fr;
+        text-align: left;
+    }
+
+    .timeline {
+        padding-left: 20px;
+    }
+
+    .timeline-card::before {
+        left: -29px;
+    }
+
+    .internship-card {
+        padding: 22px;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header>
+    <div class="container navbar">
+
+        <a href="#home" class="logo">
+            Divyasri
+        
+        </a>
+
+        <button class="menu-btn" id="menuBtn"
+            aria-label="Toggle menu">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#internship">Internship</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </div>
+</header>
+
+<!-- HOME -->
+
+<section class="home" id="home">
+
+    <div class="container home-content">
+
+        <div class="home-text">
+
+            <p class="intro">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hi, I'm <span>Divyasri</span></h1>
+
+            <h3>Final Year <span>IT Student</span></h3>
+
+            <p>
+                I am a passionate Information Technology student
+                interested in Front-End Development and Data Analytics.
+                I enjoy learning new technologies, developing creative
+                solutions and improving my technical skills.
+            </p>
+
+            <div class="social-icons">
+
+                <!-- Add your real profile URLs -->
+
+                <a href="#" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+
+                <a href="#" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+
+                <a href="mailto:YOUR_divyasri470211@gmail.com"
+                   aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+
+            </div>
+
+            <a href="#about" class="btn">Explore My Profile</a>
+
+        </div>
+
+        <div class="profile-image">
+
+            <!-- Replace with your own photo -->
+
+            <img src="profile.jpg"
+                 alt="Divyasri profile photo">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>About <span>Me</span></h2>
+            <p>Get to know more about me</p>
+        </div>
+
+        <div class="about-content">
+
+            <div class="about-image">
+
+                <img src="profile.jpg"
+                     alt="My profile">
+
+            </div>
+
+            <div class="about-text">
+
+                <h3>I'm Divyasri, an <span>IT Student</span></h3>
+
+                <p>
+                    I am currently pursuing my final year Bachelor
+                    of Technology in Information Technology.
+                    I have basic knowledge of Java, Python, SQL,
+                    HTML and CSS.
+                </p>
+
+                <p>
+                    I have completed a Data Analytics internship
+                    where I gained practical experience in data
+                    cleaning, SQL queries, data visualization and
+                    dashboard creation using Power BI.
+                </p>
+
+                <p>
+                    I am interested in Front-End Development and
+                    continuously improving my technical knowledge
+                    through practical projects and learning.
+                </p>
+
+                <div class="about-info">
+
+                    <div>
+                        <strong>Education</strong>
+                        B.Tech – Information Technology
+                    </div>
+
+                    <div>
+                        <strong>Career Interest</strong>
+                        Front-End Development
+                    </div>
+
+                    <div>
+                        <strong>Internship</strong>
+                        Data Analytics
+                    </div>
+
+                    <div>
+                        <strong>Strengths</strong>
+                        Quick Learner, Hardworking, Confident
+                    </div>
+
+                </div>
+
+                <a href="#contact" class="btn">Contact Me</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>My Technical <span>Skills</span></h2>
+
+            <p>Technologies and tools I have learned</p>
+
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <i class="fab fa-java"></i>
+                <h3>Java</h3>
+                <p>Basic Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-python"></i>
+                <h3>Python</h3>
+                <p>Basic Programming & Data Analysis</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-database"></i>
+                <h3>SQL</h3>
+                <p>Database Queries</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-html5"></i>
+                <h3>HTML</h3>
+                <p>Web Page Structure</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-css3-alt"></i>
+                <h3>CSS</h3>
+                <p>Web Page Styling</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-chart-bar"></i>
+                <h3>Power BI</h3>
+                <p>Data Visualization & Dashboards</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fas fa-file-excel"></i>
+                <h3>MS Excel</h3>
+                <p>Data Handling</p>
+            </div>
+
+            <div class="skill-card">
+                <i class="fab fa-figma"></i>
+                <h3>Figma</h3>
+                <p>UI/UX Design</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section class="education" id="education">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>My <span>Education</span></h2>
+
+            <p>My academic journey</p>
+
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-card">
+
+                <h3>Bachelor of Technology</h3>
+
+                <p>
+                    Department: Information Technology<br>
+                    Institution: Arunai Engineering College <br>
+                    Status: Final Year – Pursuing
+                </p>
+
+            </div>
+
+            <div class="timeline-card">
+
+                <h3>Higher Secondary Education</h3>
+
+                <p>
+                    Institution: Sri Ramana Maharshi Matriculation Higher Secondary School<br>
+                    Status: Completed
+                </p>
+
+            </div>
+
+            <div class="timeline-card">
+
+                <h3>Secondary Education</h3>
+
+                <p>
+                    Institution: Sri Ramana Maharshi Matriculation Higher Secondary School<br>
+                    Status: Completed
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- INTERNSHIP -->
+
+<section id="internship">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>My <span>Internship</span></h2>
+
+            <p>Practical learning and professional experience</p>
+
+        </div>
+
+        <div class="internship-card">
+
+            <h3>Data Analytics Intern</h3>
+
+            <h4>Aprotech – West Tambaram, Chennai</h4>
+
+            <p>
+                Completed a one-month internship in Data Analytics.
+                Gained practical knowledge of data preparation,
+                analysis, visualization and dashboard development.
+            </p>
+
+            <ul>
+
+                <li>Worked with Kaggle datasets.</li>
+
+                <li>Performed data cleaning using Jupyter Notebook.</li>
+
+                <li>Worked with SQL and MySQL Workbench.</li>
+
+                <li>Created interactive dashboards using Power BI.</li>
+
+                <li>Used graphs, charts and KPI cards for visualization.</li>
+
+                <li>Explored Python, Matplotlib and Seaborn.</li>
+
+                <li>Learned basic UI/UX design using Figma.</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section class="projects" id="projects">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>My <span>Projects</span></h2>
+
+            <p>Some of my academic and practical projects</p>
+
+        </div>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+
+                <i class="fas fa-chart-line"></i>
+
+                <h3>Sales Performance Dashboard</h3>
+
+                <p>
+                    Developed a sales dashboard to analyze business
+                    performance, sales trends, revenue and key
+                    performance indicators.
+                </p>
+
+                <div class="project-tags">
+                    <span>Power BI</span>
+                    <span>Excel</span>
+                    <span>Data Analytics</span>
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <i class="fas fa-users"></i>
+
+                <h3>HR Analytics Dashboard</h3>
+
+                <p>
+                    Analyzed employee-related information and
+                    presented useful insights through charts,
+                    graphs and visual reports.
+                </p>
+
+                <div class="project-tags">
+                    <span>Power BI</span>
+                    <span>SQL</span>
+                    <span>Analytics</span>
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <i class="fas fa-film"></i>
+
+                <h3>Netflix Data Analysis</h3>
+
+                <p>
+                    Explored Netflix dataset information to identify
+                    content trends, genres and other useful insights
+                    through data analysis.
+                </p>
+
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>Pandas</span>
+                    <span>Data Analysis</span>
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <i class="fas fa-graduation-cap"></i>
+
+                <h3>Student Performance Analysis</h3>
+
+                <p>
+                    Analyzed student performance data and created
+                    visual reports to understand academic results
+                    and performance patterns.
+                </p>
+
+                <div class="project-tags">
+                    <span>Power BI</span>
+                    <span>Excel</span>
+                    <span>Visualization</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CERTIFICATIONS -->
+
+<section id="certificates">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>My <span>Certifications</span></h2>
+
+            <p>Courses and training I have completed</p>
+
+        </div>
+
+        <div class="certificate-grid">
+
+            <div class="certificate-card">
+
+                <i class="fas fa-certificate"></i>
+
+                <h3>Data Analytics Using Python</h3>
+
+                <p>Data Analytics Training</p>
+
+            </div>
+
+            <div class="certificate-card">
+
+                <i class="fas fa-chart-pie"></i>
+
+                <h3>Power BI</h3>
+
+                <p>Data Visualization Training</p>
+
+            </div>
+
+            <div class="certificate-card">
+
+                <i class="fas fa-laptop-code"></i>
+
+                <h3>UI/UX Design</h3>
+
+                <p>Figma Design Training</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Contact <span>Me</span></h2>
+
+            <p>Let's connect and discuss opportunities</p>
+
+        </div>
+
+        <div class="contact-content">
+
+            <p>
+                I am looking forward to starting my professional
+                journey, learning new technologies and contributing
+                my skills to an organization. Feel free to contact me
+                for internship and job opportunities.
+            </p>
+
+            <div class="contact-links">
+
+                <a href="mailto:YOUR_divyasri470211@gmail.com">
+
+                    <i class="fas fa-envelope"></i>
+                    Email Me
+
+                </a>
+
+                <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"
+                   target="_blank">
+
+                    <i class="fab fa-linkedin"></i>
+                    LinkedIn
+
+                </a>
+
+                <a href="https://github.com/YOUR-GITHUB"
+                   target="_blank">
+
+                    <i class="fab fa-github"></i>
+                    GitHub
+
+                </a>
+
+                <a href="tel:+91XXXXXXXXXX">
+
+                    <i class="fas fa-phone"></i>
+                    Call Me
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        Designed and Developed by
+        <span>Divyasri</span>
+    </p>
+
+    <p>© <span id="year"></span> All Rights Reserved.</p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function() {
+
+    navLinks.classList.toggle("active");
+
+    menuBtn.textContent =
+        navLinks.classList.contains("active") ? "✕" : "☰";
+
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+    link.addEventListener("click", function() {
+
+        navLinks.classList.remove("active");
+        menuBtn.textContent = "☰";
+
+    });
+
+});
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
